@@ -1,0 +1,11 @@
+[
+  {
+    "id": "CconGrass",
+    "name": "CCON Grass",
+    "category": "grass",
+    "markdownFile": "addons/CconGrass/CconGrass.md",
+    "imageUrl": "https://raw.githubusercontent.com/xrSimpAI/HIKE_ASSETS/refs/heads/main/addons/CconGrass/CconGrass.jpg",
+    "version": "1.0",
+    "downloadUrl": "https://github.com/xrSimpAI/HIKE_ASSETS/releases/download/Addons/ccon_grass.sq_addons"
+  }
+]
