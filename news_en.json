@@ -1,0 +1,11 @@
+{
+  "articles": [
+    {
+      "category": "Update",
+      "title": "Global Update from 08.12.2026",
+      "summary": "Final update. Saves from older versions of the mod will not work, the mod has been completely re-uploaded.",
+      "content": "Changelog:\nGraphics:\n• reworked weather cycles, removed bad skyboxes\n• new weather manager - after save-load, the weather remains the same\n• fixed the bug with the flickering sun while running\n• fixed water - no more monstrous flow speed\n\nYantar Location:\n• more decor at the military checkpoint\n• patched a hole in the terrain\n• added an extra ladder to Gorbun's stash\n• added forgotten no-suns\n\nQuests:\n• Siply should no longer freak out if he spots enemies\n• the final quest starts earlier so as not to confuse the player\n• reworked radiant quests for stalkers - now they are completely random\n• Sakharov should talk to the player near the end of the game\n• bloodsuckers attacking the village live 5 seconds longer\n• Ryaboy on the Radar is always online, now he shouldn't reset his logic\n• in the 'talk to Sakharov' quest, there is now a marker on him\n• reduced the health of windmills\n\nWeapons:\n• fixed aiming on some weapons where necessary\n• reworked grenade throws\n• increased durability of all weapons\n• fixed weapon sound issues\n\nOther:\n• localization fixes\n• transition to Pripyat is covered by a PSI-zone\n• added various loot to the Yantar location\n• increased A-Life radius to 200 meters\n• Ryaboy on the Radar can repair and upgrade weapons\n• fixed a random engine crash",
+	  "imageUrl": "https://raw.githubusercontent.com/xrSimpAI/HIKE_ASSETS/main/news/1.jpg"
+    }
+  ]
+}
